@@ -115,5 +115,3 @@ Die Komponente akzeptiert folgende definierte Props. Alle anderen Attribute (wie
 | `simple` | `bool` | `false` | Wenn `true`, werden Label, Container, Hint und Error-Message weggelassen. |
 
 *\*Das `name` Attribut wird oft implizit benötigt, um `id` und `for` Attribute für Labels korrekt zu verknüpfen.*
-
-```
