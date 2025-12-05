@@ -1,4 +1,3 @@
-````markdown
 # Inputs & Form Controls
 
 Die Input-Komponenten sind Wrapper um die Standard Bootstrap 5 Form-Controls. Sie wurden entwickelt, um redundanten Code zu reduzieren: **Label**, **Input**, **Fehlermeldung**, **Hilfetext** und **Validierungs-Klassen** werden automatisch generiert.
@@ -117,5 +116,4 @@ Die Komponente akzeptiert folgende definierte Props. Alle anderen Attribute (wie
 
 *\*Das `name` Attribut wird oft implizit benötigt, um `id` und `for` Attribute für Labels korrekt zu verknüpfen.*
 
-```
 ```
