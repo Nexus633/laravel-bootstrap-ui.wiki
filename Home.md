@@ -54,6 +54,7 @@ Strukturierung deiner Anwendung.
   * **[[Buttons]]** – Buttons mit automatischem Loading-State.
   * **[[Theme Toggle]]** – Dark/Light Mode Switcher.
   * **[[Cards]]** – Container für Inhalte.
+  * **[[Icons]]** – Icons für Inhalte.
 
 ### ⚙️ Setup & Core
 
