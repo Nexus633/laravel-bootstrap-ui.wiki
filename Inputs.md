@@ -5,7 +5,7 @@ Die Input-Komponenten sind Wrapper um die Standard Bootstrap 5 Form-Controls. Si
 ## Verfügbare Komponenten
 
 * `x-bs::input` – Der Allrounder (Text, Email, Date, etc.)
-* `x-bs::password` – Passwort-Feld.
+* `x-bs::password` – [[Passwort-Feld]].
 * `x-bs::input-group` – Wrapper für komplexe Gruppen.
 * `x-bs::input-group.text` – Innerhalb von komplexen Gruppen.
 
