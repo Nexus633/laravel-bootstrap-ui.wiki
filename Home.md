@@ -38,7 +38,7 @@ Alle Formularfelder unterstützen `wire:model.live` und natives Debouncing.
   * **[[Inputs]]** – Text, Passwort, Range, Textarea und Input-Groups.
   * **[[Select & Dropdown]]** – Select-Felder und Dropdown-Menüs.
   * **[[Checks & Radios]]** – Checkboxen, Radio-Buttons und Switches.
-  * **[[Range]]** – Range.
+  * **[[Range]]** – Range-Slider.
 
 ### 🔔 Feedback & Notifications
 
