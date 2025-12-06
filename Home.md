@@ -60,6 +60,7 @@ Strukturierung deiner Anwendung.
 ### ⚙️ Setup & Core
 
   * **[[Installation & Assets]]** – Einbindung von `x-bs::head` und `x-bs::scripts`.
+  * **[[Config]]** – Konfigurationen und Einstellungen
 
 -----
 
