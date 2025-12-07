@@ -29,38 +29,38 @@ Hier findest du die Dokumentation zu den einzelnen Modulen.
 
 Vollständig reaktive Charts (basierend auf Chart.js), die "flackerfrei" mit Livewire-Updates umgehen.
 
-  * **[[Charts]]** – Anleitung für `x-bs::chart.bar`, `line`, `doughnut` und `pie`.
+  * **[[Charts|11.-Charts]]** – Anleitung für `x-bs::chart.bar`, `line`, `doughnut` und `pie`.
 
 ### 📝 Formulare & Inputs
 
 Alle Formularfelder unterstützen `wire:model.live` und natives Debouncing.
 
-  * **[[Inputs]]** – Text, Passwort, Range, Textarea und Input-Groups.
-  * **[[Select & Dropdown]]** – Select-Felder und Dropdown-Menüs.
-  * **[[Checks & Radios]]** – Checkboxen, Radio-Buttons und Switches.
-  * **[[Range]]** – Range-Slider.
+  * **[[Inputs|06.-Inputs]]** – Text, Passwort, Range, Textarea und Input-Groups.
+  * **[[Select & Dropdown|08.-Select-&-Dropdown]]** – Select-Felder und Dropdown-Menüs.
+  * **[[Checks & Radios|07.-Checks-&-Radios]]** – Checkboxen, Radio-Buttons und Switches.
+  * **[[Range|09.-Range]]** – Range-Slider.
 
 ### 🔔 Feedback & Notifications
 
 Globales Benachrichtigungssystem.
 
-  * **[[Toasts & Flash]]** – Globale Benachrichtigungen via Facade (`Toast::info(...)`) und Session-Flash.
-  * **[[Alerts & Badges]]** – Statische Hinweise und Status-Badges.
+  * **[[Toasts & Flash|04.1-Toasts-&-Flash]]** – Globale Benachrichtigungen via Facade (`Toast::info(...)`) und Session-Flash.
+  * **[[Alerts & Badges|04.-Alerts-&-Badges]]** – Statische Hinweise und Status-Badges.
 
 ### 🧱 UI & Layout
 
 Strukturierung deiner Anwendung.
 
-  * **[[Grid System]]** – `Row`, `Col` und `Container` (vereinfachte Syntax).
-  * **[[Buttons]]** – Buttons mit automatischem Loading-State.
-  * **[[Theme Toggle]]** – Dark/Light Mode Switcher.
-  * **[[Cards]]** – Container für Inhalte.
-  * **[[Icons]]** – Icons für Inhalte.
+  * **[[Grid System|02.-Grid-System]]** – `Row`, `Col` und `Container` (vereinfachte Syntax).
+  * **[[Buttons|03.-Buttons]]** – Buttons mit automatischem Loading-State.
+  * **[[Theme Toggle|10.-Theme-Toggle]]** – Dark/Light Mode Switcher.
+  * **[[Cards|12.-Card]]** – Container für Inhalte.
+  * **[[Icons|05.-Icons]]** – Icons für Inhalte.
 
 ### ⚙️ Setup & Core
 
-  * **[[Installation & Assets]]** – Einbindung von `x-bs::head` und `x-bs::scripts`.
-  * **[[Config]]** – Konfigurationen und Einstellungen
+  * **[[Installation & Assets|01.-Installation-&-Assets]]** – Einbindung von `x-bs::head` und `x-bs::scripts`.
+  * **[[Config|01.1-Config]]** – Konfigurationen und Einstellungen
 
 -----
 
