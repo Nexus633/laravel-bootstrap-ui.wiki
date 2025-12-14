@@ -1,7 +1,7 @@
 ### 🚀 1. Getting Started
 *Alles, was man für den Start benötigt.*
 
-* **01. Installation & Assets**
+* **[[01. Installation & Assets|01.-Installation-&-Assets]]**
     * **01.1 Config**
 * **02. Theme Toggle** *(Gehört zum Basis-Setup)*
 
