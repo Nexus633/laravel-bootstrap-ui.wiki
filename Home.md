@@ -70,9 +70,10 @@ Reaktive Eingabefelder mit `wire:model` Support.
 ### 🎨 Formulare (Erweitert)
 Komplexe Eingabemethoden.
 * **[[Editor (WYSIWYG) 📄|06.-Editor-(WYSIWYG)-📄]]** – Quill.js Integration.
-* **[[Date Picker 📅|06.1-Date-Picker-📅]]** – Datumsauswahl (Flatpickr).
+* **[[Date Picker 📅|06.1-Date-Picker-📅]]** – Datumsauswahl.
 * **[[Time Picker ⏰|06.2-Time-Picker-⏰]]** – Zeitauswahl.
 * **[[Color Picker 🌈|06.3-Color-Picker-🌈]]** – Farbwahl (Input & Text).
+* **[[Autocomplete 🔍|06.4-Autocomplete-🔍]]** – Typeahead (Input & Text).
 
 ### 🗂️ Datenanzeige (Container)
 Gruppierung von Inhalten.
