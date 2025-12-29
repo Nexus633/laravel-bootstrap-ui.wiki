@@ -93,6 +93,7 @@ Daten ansprechend aufbereiten.
 * **[[Charts 🥧|08.4-Charts-🥧]]** – Chart.js Diagramme (Bar, Line, Pie, Doughnut).
 * **[[Empty State 🍃|08.5-Empty-State-🍃]]** – Platzhalter für leere Daten.
 * **[[Treeview 🌳|08.6-Treeview-🌳]]** – Rekursive Dateibaum-Darstellung.
+* **[[Code-Block 💻|08.7-Code-Block-💻]]** – Darstellung von Code ausschnitten.
 
 ### 🔔 Feedback & Overlay
 Benutzer informieren.
