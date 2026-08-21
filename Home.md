@@ -1,7 +1,3 @@
-Verstanden! Ich habe die Emojis nun **in den Link-Text** integriert. Das bedeutet, dass der gesamte Text inklusive Emoji klickbar ist.
-
-Hier ist der Code für deine **Home** Seite in der GitHub Wiki:
-
 # Willkommen bei den Bootstrap 5 Livewire Components 👋
 
 Diese Bibliothek bietet dir einen kompletten Satz an **Laravel Blade Komponenten**, die **Bootstrap 5** und **Livewire 3** nahtlos verbinden.
